@@ -1,8 +1,6 @@
-(This tutorial was adapted from [Lauren McCarthy's networked media](https://github.com/lmccart/itp-networked-media/wiki/Server-file-organization/_edit).)
-
 In order to complete your first assignment, you'll need to upload your files to your web server.  You'll need an FTP or SFTP ((secure) file transfer protocol) client application (Cyberduck, Fetch, Fugu, WS-FTP). [NYU's ITS group](https://www.nyu.edu/its/software/) has serveral pieces of software available for download for free including various text editors and SFTP clients.  For this class, I would recommend using Cyberduck which you can get for free.
 
-[Download Cyberduck](https://cyberduck.io).
+### [Download Cyberduck](https://cyberduck.io).
 
 Once you have cyberduck, follow these steps:
 1. Select "Open Connection".
