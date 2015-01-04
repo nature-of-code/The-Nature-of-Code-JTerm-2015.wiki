@@ -59,7 +59,8 @@ Before you can run a local server on windows with python, you'll need follow a f
   * Create a subdirectory in “www” and put your HTML/JS files inside.
   * Open your internet browser and go to the URL : http://localhost/yourfile.html.
   
-References: 
+References
+----------
 * [Steve Klise](http://sklise.com/2012/09/22/introduction-to-git/) 
 * [Craig Protzel's Tutorial](https://github.com/craigprotzel/Mashups/blob/master/05_Dealing_With_Data/Local_Server/README.md)
 * [Setting Up A Web Server](http://chimera.labs.oreilly.com/books/1230000000345/ch04.html#_setting_up_a_web_server) in Ch.4 of Interactive Data Visualization for the Web by Scott Murray
