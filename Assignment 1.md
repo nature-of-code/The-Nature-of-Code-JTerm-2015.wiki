@@ -16,5 +16,5 @@ function setup() {
 * your question here
 
 ### Add Link Your Homework
-* Your name: [your sketch](http://netid.imnyuad.com/something), [blog post](http://http://netid.imnyuad.com/blog/something), [another blog post?](http://netid.imnyuad.com/something) — any other comments
+* Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
 * 
