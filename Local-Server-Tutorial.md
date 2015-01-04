@@ -1,3 +1,7 @@
+Command Line
+------------
+We'll be using the command line regularly in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`. [This will help](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands).
+
 Setting Up A Local Server (for Macs)
 ------------------------------------
 
@@ -30,6 +34,25 @@ Either way, open up your web browser and navigate to the following url:
   ```
 
 6. You should see links to all the files in your folder. Click on the html file and your application should load. (Note, if you name your html file `index.html`, the application will load when you navigate to `http://localhost:8000`
+
+Some extra steps if you are on windows
+--------------------------------------
+* Before you can run a local server on windows with python, you'll need follow a few steps.
+  1. [Download and install python](https://www.python.org/downloads/windows/).
+  2. You'll need a console application that lets you interact with Git and your computer in much the same way as the Terminal application on Apple computers. There are several options.
+    * Option 1: Git Bash
+      * [Download and install git](http://git-scm.com/download).
+      * use all the default settings.
+      * When you get to the `Adjusting your PATH environment` screen, be sure to choose the option for `Use Git Bash Only`.
+      * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.  (Thanks to [Steve Klise](http://sklise.com/2012/09/22/introduction-to-git/) for these steps.
+   * Option 2: [Use windows built-in command prompt](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm).  This should work but you'll have to use [DOS versions of the unix commands(http://unixhelp.ed.ac.uk/DOStoUNIX.html) I'm showing in class.
+* As an alternative to the python server you can also use WAMPServer.
+  1. Download WampServer from [http://www.wampserver.com/en/](http://www.wampserver.com/en/).
+  2. Install WampServer and follow instructions.
+  3. The “www” directory will be automatically created (usually c:\wamp\www).
+  4. Create a subdirectory in “www” and put your HTML/JS files inside.
+  5. Open your internet browser and go to the URL : http://localhost/yourfile.html.
+  
 
 References: 
 * [Craig Protzel's Tutorial](https://github.com/craigprotzel/Mashups/blob/master/05_Dealing_With_Data/Local_Server/README.md)
