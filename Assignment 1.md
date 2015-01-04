@@ -1,7 +1,14 @@
 1. [Sign up for the class google group](https://groups.google.com/a/itp.nyu.edu/group/nature-of-code-abu-dhabi?hl=en).
-2. Read [Vannevar Bush's As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/).
-3. Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use createCanvas() to specify the dimensions of your canvas.
-4. Writing assignment goes here
+2. Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to put everything inside of `setup()` like below and call `createCanvas()` to specify the dimensions of your design.
+
+```
+function setup() {
+  createCanvas(____, ____);
+  // the rest of your code
+}
+```
+
+3. After reading the beginning of [Form+Code](http://formandcode.com/) and looking at [example computational media projects](https://github.com/ITPNYU/ICM-2014/wiki/Projects) write a blog post about how computation is or might be relevant to your field of study and/or personal interests.  What projects do you imagine making?    
 4. Contribute any questions below.
 5. Join class dropbox and place a **copy** of code in a folder with your name to our class' shared dropbox folder. (Look for it in email.)
 
