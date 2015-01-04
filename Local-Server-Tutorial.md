@@ -48,7 +48,7 @@ Before you can run a local server on windows with python, you'll need follow a f
       * [Download and install git](http://git-scm.com/download).
       * use all the default settings.
       * When you get to the `Adjusting your PATH environment` screen, be sure to choose the option for `Use Git Bash Only`.
-      * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.  (Thanks to [Steve Klise](http://sklise.com/2012/09/22/introduction-to-git/) for these steps.
+      * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.
 
    * Option 2: [Use windows built-in command prompt](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm).  This should work but you'll have to use [DOS versions of the unix commands](http://unixhelp.ed.ac.uk/DOStoUNIX.html) I'm showing in class.
 
@@ -60,5 +60,7 @@ Before you can run a local server on windows with python, you'll need follow a f
   * Open your internet browser and go to the URL : http://localhost/yourfile.html.
   
 References: 
+* [Steve Klise](http://sklise.com/2012/09/22/introduction-to-git/) 
 * [Craig Protzel's Tutorial](https://github.com/craigprotzel/Mashups/blob/master/05_Dealing_With_Data/Local_Server/README.md)
 * [Setting Up A Web Server](http://chimera.labs.oreilly.com/books/1230000000345/ch04.html#_setting_up_a_web_server) in Ch.4 of Interactive Data Visualization for the Web by Scott Murray
+* [ITP Creative JS](https://github.com/lmccart/itp-creative-js/wiki/SimpleHTTPServer)
