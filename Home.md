@@ -1,5 +1,5 @@
-# Assignments
+## Assignments
 * [Assignment #1](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-1)
 
-# Tutorials
+## Tutorials
 * [Running things locally]()
