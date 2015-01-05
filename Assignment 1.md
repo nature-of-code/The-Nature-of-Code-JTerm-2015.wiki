@@ -1,15 +1,10 @@
 - [Sign up for the class google group](https://groups.google.com/a/itp.nyu.edu/group/nature-of-code-abu-dhabi?hl=en).
-- Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to put everything inside of `setup()` like below and call `createCanvas()` to specify the dimensions of your design.
-
-```
-function setup() {
-  createCanvas(____, ____);
-  // the rest of your code
-}
-```
-
+- Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to put everything inside of `setup()` like below and call `createCanvas()` to specify the dimensions of your design. (We will complete this assignment in class).
+- Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  If you are stuck, here are some ideas.
+    - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/blob/master/examples/02_animation/01_nervous_square/sketch.js)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
+    - Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/02_animation/02_painting).  
 - After reading the beginning of [Form+Code](http://formandcode.com/) and looking at [example computational media projects](https://github.com/ITPNYU/ICM-2014/wiki/Projects) write a blog post about how computation applies to something *your* interests.  This could be your major, a different class you took last term, a personal hobby, or a cause you care about.  What projects do you imagine making this term?
-- In the same blog post (or a new one), document the process of creating your homework assignment.  What pitfalls did you run into?  What could you not figure out how to do? [Here](http://www.peachriot.com/pizza-pizza/) [are](http://www.ndhubbard.com/itp/shades-in-processing/) [some](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) [examples](http://www.martsromero.com/hw-1-skyhigh-itp/).
+- In the same blog post (or a new one), document the process of creating the above two sketches.  What pitfalls did you run into?  What could you not figure out how to do? [Here](http://www.peachriot.com/pizza-pizza/) [are](http://www.ndhubbard.com/itp/shades-in-processing/) [some](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) [examples](http://www.martsromero.com/hw-1-skyhigh-itp/).
 - Note that the total writing requirement for the term is 7,000 words so you'll want to keep each post around 700 words to keep up.
 - Contribute any questions below.
 
