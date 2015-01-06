@@ -6,7 +6,7 @@ Once you have CyberDuck, follow these steps:
 
 1. Select "Open Connection".
 2. Change protocol to "SFTP".
-   - Server: server address is "netid.imnyuad.comcom"
+   - Server: server address is `caroline.dreamhost.com` (The screenshot below is wrong!)
    - Username: your netid
    - Password: your password I gave you in class (e-mail me if you forget)
 
