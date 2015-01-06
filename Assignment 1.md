@@ -12,7 +12,7 @@
 7. Add a link to your sketch running online and your blog post(s) below.
 
 ### Questions
-* your question here
+* [Duru] - I wanted to add sound, downloaded the Sound.js file but for some reason the page kept on saying "Uploading." (I cut the .mp3 file so I don't really think it's the size. I removed it in the end. Can I fix this?)
 
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
