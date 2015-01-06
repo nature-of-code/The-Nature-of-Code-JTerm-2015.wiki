@@ -17,6 +17,6 @@
 
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
-* D. Duru Aydin, "Annoying Dart" (http://dda255.imnyuad.com/assignment1/), [write up in process]
+* D. Duru Aydin, ["Annoying Dart"](http://dda255.imnyuad.com/assignment1/), [write up in process]
 * your name, links
 * your name, links
