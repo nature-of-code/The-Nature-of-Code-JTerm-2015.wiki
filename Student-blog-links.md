@@ -1,0 +1,13 @@
+* http://dda255.imnyuad.com/blog
+* http://jne241.imnyuad.com/blog
+* http://ag3754.imnyuad.com/blog
+* http://tj626.imnyuad.com/blog
+* http://pyl266.imnyuad.com/blog
+* http://nmm380.imnyuad.com/blog
+* http://an1665.imnyuad.com/blog
+* http://es3099.imnyuad.com/blog
+* http://jks405.imnyuad.com/blog
+* http://as8490.imnyuad.com/blog
+* http://tt1091.imnyuad.com/blog
+* http://atz214.imnyuad.com/blog
+* http://yz1345.imnyuad.com/blog
