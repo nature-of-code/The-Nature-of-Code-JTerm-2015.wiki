@@ -1,3 +1,4 @@
+1. Sign up for a github account to be able to edit this wiki.
 1. [Sign up for the class google group](https://groups.google.com/a/itp.nyu.edu/group/nature-of-code-abu-dhabi?hl=en).
 2. Read p. 8-41 of Form + Code
 3. (completed in class) Using [p5.js](http://p5js.org/), create your own screen drawing: abstract design, self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  [Here's a simple example](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/blob/master/examples/01_basics/01_color/sketch.js).
