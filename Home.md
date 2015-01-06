@@ -3,3 +3,4 @@
 
 ## Tutorials
 * [Running things locally](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Local-Server-Tutorial)
+* [SFTP](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/SFTP-Tutorial)
