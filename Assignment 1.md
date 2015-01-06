@@ -15,4 +15,4 @@
 
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
-* 
+*
