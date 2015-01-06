@@ -9,6 +9,7 @@
 5. In the same blog post (or a new one), document the process of creating the above two sketches.  What pitfalls did you run into?  What could you not figure out how to do? [Here](http://www.peachriot.com/pizza-pizza/) [are](http://www.ndhubbard.com/itp/shades-in-processing/) [some](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) [examples](http://www.martsromero.com/hw-1-skyhigh-itp/).
   - Note that the total writing requirement for the term is 7,000 words so you'll want to keep each post around 700 words to keep up.
 6. Contribute any questions below.
+7. Add a link to your sketch running online and your blog post(s) below.
 
 ### Questions
 * your question here
