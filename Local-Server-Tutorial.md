@@ -44,15 +44,16 @@ Before you can run a local server on windows with python, you'll need follow a f
 
 2. You'll need a console application that lets you interact with Git and your computer in much the same way as the Terminal application on Apple computers. There are several options.
 
-    * Option 1: Git Bash
-      * [Download and install git](http://git-scm.com/download).
-      * use all the default settings.
-      * When you get to the `Adjusting your PATH environment` screen, be sure to choose the option for `Use Git Bash Only`.
-      * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.
+3. Install Git Bash
+  * [Download and install git](http://git-scm.com/download).
+  * use all the default settings.
+  * When you get to the `Adjusting your PATH environment` screen, be sure to choose the option for `Use Git Bash Only`.
+  * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.
+  * You will now need to make sure that Git Bash recognizes python.  You can do this temporarily with this command in Git Bash: `PATH=$PATH:/c/Python27/` (or whatever version of python you are running).  However if you want this to be permanent you'll need to add `c:\python27` to your system environment variable `path`. [Here is how you access that.](http://www.computerhope.com/issues/ch000549.htm).
 
-   * Option 2: [Use windows built-in command prompt](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm).  This should work but you'll have to use [DOS versions of the unix commands](http://unixhelp.ed.ac.uk/DOStoUNIX.html) I'm showing in class.
+* An alternative to Git Bash is the [windows built-in command prompt](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm).  This should work but you'll have to use [DOS versions of the unix commands](http://unixhelp.ed.ac.uk/DOStoUNIX.html) I'm showing in class. 
 
-3. As an alternative to the python server you can also use WAMPServer.
+* An alternative to all of this is WAMPServer.
   * Download WampServer from [http://www.wampserver.com/en/](http://www.wampserver.com/en/).
   * Install WampServer and follow instructions.
   * The “www” directory will be automatically created (usually c:\wamp\www).
