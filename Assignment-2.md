@@ -1,4 +1,4 @@
-1. If object-oriented programming is new to you read Chapter 8 of Learning Processing or the shorter [Processing OOP tutorial](https://processing.org/tutorials/objects/)
+1. If object-oriented programming is new to you, read Chapter 8 of Learning Processing or the shorter [Processing OOP tutorial](https://processing.org/tutorials/objects/)
 2. Read the [Nature of Code Introduction](http://natureofcode.com/book/introduction/)
 3. Read ["Hackers and Painters"](http://www.paulgraham.com/hp.html) by Paul Graham
 4. Create one or more p5.js sketches that involve rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.
