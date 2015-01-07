@@ -24,7 +24,7 @@
 * Amber Nomani: [Bubbles](http://an1665.imnyuad.com/assignment1/), [write-up](http://an1665.imnyuad.com/blog/?p=6)
 * Eszter Sarkozi:[Meadow] (http://es3099.imnyuad.com/assignment1/), [write-up](http://es3099.imnyuad.com/blog/?p=6)
 * Benny Lu: [Smoke] (http://pyl266.imnyuad.com/Assignment%2001/), [Data Visualization](http://pyl266.imnyuad.com/blog/?p=4)
-* Andrei Stoica  [write-up](http://as8490.imnyuad.com/blog/?p=4)
+* Andrei Stoica  [sketch](http://as8490.imnyuad.com/Assignment1), [write-up](http://as8490.imnyuad.com/blog/?p=4)
 * Jean Edwards, [NYU] (http://jne241.imnyuad.com/Assignment%201/) , [Write up] (http://jne241.imnyuad.com/blog/?p=4)
 * Talha Javed: [Sketch:Android](http://tj626.imnyuad.com/assignment1/Drawing/), [Animation:Spiraling Circle](http://tj626.imnyuad.com/assignment1/Animation/), [Write-up](http://tj626.imnyuad.com/blog/nature-of-code-assignment-1-my-first-venture-into-p5-js/)
 * Yanfei Zhang: [Star] (http://yz1345.imnyuad.com/assignment1/)
