@@ -21,7 +21,7 @@
 * Benny:
 * Andrei: [Beach soccer(on a very windy day)](http://as8490.imnyuad.com/Assignment2/)
 * Jean:
-* Talha:
+* Talha: [Tic-Tac-Toe] (http://tj626.imnyuad.com/assignment2/) , [Write-Up]
 * Yanfei:
 * Antenah:
 * Abijhai:
