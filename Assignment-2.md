@@ -19,7 +19,7 @@
 * Amber:
 * Eszter:
 * Benny:
-* Andrei: [Beach soccer(on a very windy day)](http://as8490.imnyuad.com/Assignment2/)
+* Andrei: [Beach soccer(on a very windy day)](http://as8490.imnyuad.com/Assignment2/) [write-up](http://as8490.imnyuad.com/blog/?p=7)
 * Jean:
 * Talha: [Tic-Tac-Toe] (http://tj626.imnyuad.com/assignment2/) , [Write-Up] ()
 * Yanfei:
