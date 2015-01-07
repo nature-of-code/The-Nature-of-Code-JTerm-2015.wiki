@@ -1,4 +1,4 @@
-(in progress, some notes below for reference)
+### (in progress, some notes below for reference)
 
 - Homework
     - Part 1: Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
