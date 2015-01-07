@@ -26,4 +26,4 @@
 * Benny Lu: [Smoke] (http://pyl266.imnyuad.com/Assignment%2001/), [Data Visualization](http://pyl266.imnyuad.com/blog/?p=4)
 * Andrei Stoica  [write-up](http://as8490.imnyuad.com/blog/?p=4)
 * Jean Edwards, [NYU] (http://jne241.imnyuad.com/Assignment%201/) , [Write up] (http://jne241.imnyuad.com/blog/?p=4)
-* Talha Javed: [Sketch-Android](http://tj626.imnyuad.com/assignment1/Drawing/),[Animation-Spiraling Circle](http://tj626.imnyuad.com/assignment1/Animation/),[write-up]()
+* Talha Javed: [Sketch:Android](http://tj626.imnyuad.com/assignment1/Drawing/), [Animation:Spiraling Circle](http://tj626.imnyuad.com/assignment1/Animation/), [Write-up]()
