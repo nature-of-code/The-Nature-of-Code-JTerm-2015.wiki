@@ -20,5 +20,5 @@
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
 * D. Duru Aydin, ["Annoying Dart"](http://dda255.imnyuad.com/assignment1/), [write up in process]
 * Thinh Tran, Of [London](http://tt1091.imnyuad.com/Assignment1/drawing/) and [running around in circle](http://tt1091.imnyuad.com/Assignment1/animate/), [write-up](http://tt1091.imnyuad.com/blog/?p=14)
-* Jocelyn Schulz, [Sketch] (http://jks405.imnyuad.com/assignment1/), [Doc] (http://jks405.imnyuad.com/blog/?p=1)
+* Jocelyn Schulz : [Sketch] (http://jks405.imnyuad.com/assignment1/), [Doc] (http://jks405.imnyuad.com/blog/?p=1)
 * your name, links
