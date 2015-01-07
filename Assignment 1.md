@@ -28,3 +28,6 @@
 * Jean Edwards, [NYU] (http://jne241.imnyuad.com/Assignment%201/) , [Write up] (http://jne241.imnyuad.com/blog/?p=4)
 * Talha Javed: [Sketch:Android](http://tj626.imnyuad.com/assignment1/Drawing/), [Animation:Spiraling Circle](http://tj626.imnyuad.com/assignment1/Animation/), [Write-up](http://tj626.imnyuad.com/blog/nature-of-code-assignment-1-my-first-venture-into-p5-js/)
 * Yanfei Zhang: [Star] (http://yz1345.imnyuad.com/assignment1/)
+* Antenah:
+* Abijhai:
+* Nkosikhona:
