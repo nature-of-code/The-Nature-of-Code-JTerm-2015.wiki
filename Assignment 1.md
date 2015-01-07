@@ -24,5 +24,5 @@
 * Amber Nomani: [Bubbles](http://an1665.imnyuad.com/assignment1/), [write-up](http://an1665.imnyuad.com/blog/?p=6)
 * Eszter Sarkozi:[Meadow] (http://es3099.imnyuad.com/assignment1/), [write-up](http://es3099.imnyuad.com/blog/?p=6)
 * Benny Lu: [Smoke] (http://pyl266.imnyuad.com/Assignment%2001/), [Data Visualization](http://pyl266.imnyuad.com/blog/?p=4)
-* Andrei Stoica [couldn't upload sketch], [write-up](http://as8490.imnyuad.com/blog/?p=4)
+* Andrei Stoica  [write-up](http://as8490.imnyuad.com/blog/?p=4)
 * your name, links
