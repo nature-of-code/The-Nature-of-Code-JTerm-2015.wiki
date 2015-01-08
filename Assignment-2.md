@@ -14,7 +14,7 @@
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
 * Duru: 
-* Thinh:
+* Thinh: [Sinking Stairs](http://tt1091.imnyuad.com/Assignment%202/), write-up in progress
 * Jocelyn:
 * Amber:
 * Eszter:
