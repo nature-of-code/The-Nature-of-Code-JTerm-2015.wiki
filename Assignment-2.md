@@ -15,7 +15,7 @@ Nkosi- How do you make a nested loop in p5.js?
 
 ### Add Link Your Homework
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
-* Duru: 
+* Duru: [write up] (http://dda255.imnyuad.com/blog/?p=22)
 * Thinh: [Sinking Stairs](http://tt1091.imnyuad.com/Assignment%202/), write-up in progress
 * Jocelyn: [Tree] (http://jks405.imnyuad.com/assignment2/) & [Doc] (http://jks405.imnyuad.com/blog/?p=27)
 * Amber: [Falling Snowflakes](http://an1665.imnyuad.com/assignment2/), [write-up](http://an1665.imnyuad.com/blog/?p=11)
