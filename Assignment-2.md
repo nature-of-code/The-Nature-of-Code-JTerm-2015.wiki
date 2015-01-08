@@ -25,4 +25,4 @@
 * Yanfei:
 * Antenah:
 * Abijhai:
-* Nkosikhona: [Snake Game] , [Write-Up] (http://nmm380.imnyuad.com/blog/?p=8 )
+* Nkosikhona: [Snake Game] (http://nmm380.imnyuad.com/Assignment2/) , [Write-Up] (http://nmm380.imnyuad.com/blog/?p=8 )
