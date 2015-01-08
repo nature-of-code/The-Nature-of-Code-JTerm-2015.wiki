@@ -30,4 +30,4 @@
 * Yanfei Zhang: [Star] (http://yz1345.imnyuad.com/assignment1/), [Write-up](http://yz1345.imnyuad.com/blog/?p=5)
 * Antenah:
 * Abijhai:
-* Nkosikhona:
+* Nkosikhona: [Snake] (http://nmm380.imnyuad.com/Assignment1/), [Write-Up] (http://nmm380.imnyuad.com/blog/?p=4)
