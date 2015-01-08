@@ -17,7 +17,7 @@
 * Thinh: [Sinking Stairs](http://tt1091.imnyuad.com/Assignment%202/), write-up in progress
 * Jocelyn:
 * Amber:
-* Eszter:
+* Eszter: [Butterfly] (http://es3099.imnyuad.com/assignment2/), [write-up] (http://es3099.imnyuad.com/blog/?p=13)
 * Benny:
 * Andrei: [Beach soccer(on a very windy day)](http://as8490.imnyuad.com/Assignment2/),  [write-up](http://as8490.imnyuad.com/blog/?p=7)
 * Jean:
