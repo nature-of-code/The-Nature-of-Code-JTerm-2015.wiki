@@ -15,7 +15,7 @@
 * Daniel Shiffman: [The Circle](http://shiffman.imnyuad.com/assignment1/), [write-up](http://www.shiffman.imnyuad.com/blog/?p=1) — any other comments
 * Duru: 
 * Thinh: [Sinking Stairs](http://tt1091.imnyuad.com/Assignment%202/), write-up in progress
-* Jocelyn:
+* Jocelyn: [Tree] (http://jks405.imnyuad.com/assignment2/) & [Doc] (http://jks405.imnyuad.com/blog/?p=27)
 * Amber: [Falling Snowflakes](http://an1665.imnyuad.com/assignment2/), [write-up](http://an1665.imnyuad.com/blog/?p=11)
 * Eszter: [Butterfly] (http://es3099.imnyuad.com/assignment2/), [write-up] (http://es3099.imnyuad.com/blog/?p=13)
 * Benny: [Pass when the Red retreats] (http://pyl266.imnyuad.com/Assignment%2002/)
