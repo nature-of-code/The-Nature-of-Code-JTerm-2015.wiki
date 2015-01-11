@@ -1,3 +1,4 @@
+###blogs
 * http://dda255.imnyuad.com/blog
 * http://jne241.imnyuad.com/blog
 * http://ag3754.imnyuad.com/blog
@@ -12,8 +13,7 @@
 * http://atz214.imnyuad.com/blog
 * http://yz1345.imnyuad.com/blog
 
-
-
+###urls
 * http://dda255.imnyuad.com
 * http://jne241.imnyuad.com
 * http://ag3754.imnyuad.com
