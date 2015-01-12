@@ -26,5 +26,5 @@ Nkosi- How do you make a nested loop in p5.js?
 * Talha: [Tic-Tac-Toe] (http://tj626.imnyuad.com/assignment2/) , [Write-Up] (http://tj626.imnyuad.com/blog/?p=28)
 * Yanfei: [Clickable grid] (http://localhost:8000/homework/02/), [Write-up] (http://yz1345.imnyuad.com/blog/?p=18)
 * Antenah:
-* Abhijai: [Slider it up] (http://ag3754.imnyuad.com/assignment2/)
+* Abhijai: [Slider it up] (http://ag3754.imnyuad.com/assignment2/). [Documentation] (http://ag3754.imnyuad.com/blog/?p=14)
 * Nkosikhona: [Snake Game] (http://nmm380.imnyuad.com/Assignment2/) , [Write-Up] (http://nmm380.imnyuad.com/blog/?p=8 )
