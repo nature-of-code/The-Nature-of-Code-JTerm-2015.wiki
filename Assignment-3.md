@@ -7,7 +7,7 @@
 
 ### Add Link Your Homework
 * Daniel Shiffman: [p5.js work](http://shiffman.imnyuad.com/assignment1/), [blog link](http://www.shiffman.imnyuad.com/blog/?p=1), [blog link](http://www.shiffman.imnyuad.com/blog/?p=2), etc.
-* Duru:
+* Duru: [Dartboard in the Pub] (http://dda255.imnyuad.com/assignment3/) and [write-up 3] (http://dda255.imnyuad.com/blog/?p=24)
 * Thinh: [Cloudy](http://tt1091.imnyuad.com/Assignment3/Cloud/) and [cloudier](http://tt1091.imnyuad.com/Assignment3/Cloud_array/), [write-up]( http://tt1091.imnyuad.com/blog/?p=30)
 * Jocelyn: 
 * Amber: 
