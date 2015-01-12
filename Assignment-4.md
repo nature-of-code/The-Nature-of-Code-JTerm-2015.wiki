@@ -19,7 +19,7 @@
 * Eszter:
 * Benny:
 * Andrei:
-* Talha: [Mouse-Trail] (http://tj626.imnyuad.com/assignment4/), [Write-up] ()
+* Talha: [Mouse-Trail] (http://tj626.imnyuad.com/assignment4/), [Write-up] (http://tj626.imnyuad.com/blog/?p=64)
 * Yanfei:
 * Antenah:
 * Abhijai: 
