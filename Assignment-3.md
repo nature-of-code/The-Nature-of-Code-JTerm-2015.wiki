@@ -16,7 +16,7 @@
 * Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/). Writing in progress.
 * Jean:
 * Talha: 
-* Yanfei:
+* Yanfei:[Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27).
 * Antenah:
 * Abhijai: [Let it Snow] (http://ag3754.imnyuad.com/assignment3/).
 * Nkosikhona: 
