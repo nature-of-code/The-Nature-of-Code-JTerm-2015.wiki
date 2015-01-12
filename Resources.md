@@ -8,12 +8,12 @@
 
 ### More advanced tutorials
 * [JavaScript the right way](http://www.jstherightway.org/)
-* [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 * [JavaScript garden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 ### Interactive tutorial / online courses
 * [CodeAcademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [Code School](https://www.codeschool.com/paths/javascript)
+* [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 
 ### Books
 * [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke
