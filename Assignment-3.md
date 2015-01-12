@@ -11,7 +11,7 @@
 * Thinh: [Cloudy](http://tt1091.imnyuad.com/Assignment3/Cloud/) and [cloudier](http://tt1091.imnyuad.com/Assignment3/Cloud_array/), [write-up]( http://tt1091.imnyuad.com/blog/?p=30)
 * Jocelyn: 
 * Amber: 
-* Eszter:
+* Eszter:[Rainy London], [write-up1] (http://es3099.imnyuad.com/blog/?p=28), [write-up2] (http://es3099.imnyuad.com/blog/?p=33)
 * Benny: [Rising Bubbles] (http://pyl266.imnyuad.com/Assignment%2003/).
 * Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/). Writing in progress.
 * Jean:
