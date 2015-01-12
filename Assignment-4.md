@@ -15,7 +15,7 @@
 * Duru:
 * Thinh:
 * Jocelyn: 
-* Amber:
+* Amber:[Chaos](http://an1665.imnyuad.com/assignment4/), [write-up](http://an1665.imnyuad.com/blog/?p=33)
 * Eszter:
 * Benny: [Aquarium Bubbles] (http://pyl266.imnyuad.com/Assignment%2004%20Alt/), [Nervous Bubbles] (http://pyl266.imnyuad.com/Assignment%2004/)
 * Andrei:
