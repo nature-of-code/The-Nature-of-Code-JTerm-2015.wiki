@@ -16,7 +16,7 @@
 * Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/), [write-up] (http://as8490.imnyuad.com/blog/?p=11)
 * Jean:[Tears-In progress](http://jne241.imnyuad.com/Assignment%203-%20tears/) [Write-up (Still in progress)] (http://jne241.imnyuad.com/blog/?p=30)
 * Talha: 
-* Yanfei: [Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27).
+* Yanfei: [Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27). [Blog on Turing's essay]. (http://yz1345.imnyuad.com/blog/what-is-the-imitation-game/)
 * Antenah:
 * Abhijai: [Let it Snow] (http://ag3754.imnyuad.com/assignment3/). [Documentation] (http://ag3754.imnyuad.com/blog/?p=13).
 * Nkosikhona:[controlled bubbles] (http://nmm380.imnyuad.com/Assignment3/) 
