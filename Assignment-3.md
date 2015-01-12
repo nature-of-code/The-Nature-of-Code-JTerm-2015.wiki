@@ -13,7 +13,7 @@
 * Amber: [Falling Snowflakes](http://an1665.imnyuad.com/assignment3/), [Write-up](http://an1665.imnyuad.com/blog/?p=24)
 * Eszter:[Rainy London] (http://es3099.imnyuad.com/assignment3/), [write-up1] (http://es3099.imnyuad.com/blog/?p=28), [write-up2] (http://es3099.imnyuad.com/blog/?p=33)
 * Benny: [Rising Bubbles] (http://pyl266.imnyuad.com/Assignment%2003/), [Thoughts on Computing Machinery and Intelligence write-up] (http://pyl266.imnyuad.com/blog/?p=23)
-* Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/). Writing in progress.
+* Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/). [write-up] (http://as8490.imnyuad.com/blog/?p=11).
 * Jean:[Tears-In progress](http://jne241.imnyuad.com/Assignment%203-%20tears/) [Write-up (Still in progress)] (http://jne241.imnyuad.com/blog/?p=30)
 * Talha: 
 * Yanfei: [Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27).
