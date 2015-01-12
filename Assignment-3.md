@@ -19,4 +19,4 @@
 * Yanfei: [Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27). [Blog on Turing's essay](http://yz1345.imnyuad.com/blog/what-is-the-imitation-game/).
 * Antenah:
 * Abhijai: [Let it Snow] (http://ag3754.imnyuad.com/assignment3/). [Documentation] (http://ag3754.imnyuad.com/blog/?p=13).
-* Nkosikhona:[controlled bubbles] (http://nmm380.imnyuad.com/Assignment3/) [write-up] (http://nmm380.imnyuad.com/blog/?p=14) 
+* Nkosikhona:[controlled bubbles] (http://nmm380.imnyuad.com/Assignment3/). [write-up] (http://nmm380.imnyuad.com/blog/?p=14) 
