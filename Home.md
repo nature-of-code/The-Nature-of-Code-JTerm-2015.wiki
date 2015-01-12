@@ -4,5 +4,6 @@
 * [Assignment #3](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-3)
 
 ## Tutorials
+* [Additional JavaScript resources]()
 * [Running things locally](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Local-Server-Tutorial)
 * [SFTP](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/SFTP-Tutorial)
