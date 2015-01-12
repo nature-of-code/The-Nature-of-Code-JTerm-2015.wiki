@@ -1,6 +1,10 @@
 ### Quick reference tutorials
+* [Basics of JS from p5.js](https://github.com/lmccart/p5.js/wiki/JavaScript-basics)
 * [A re-introduction to JS by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 * [JavaScript 101 from JQuery](https://learn.jquery.com/javascript-101/)
+* [p5.js getting started tutorial](https://github.com/robynitp/networkedmedia/wiki/Week-2-Notes)
+* [HTML tutorial](https://github.com/robynitp/networkedmedia/wiki/Intro-to-HTML)
+* [CSS tutorial](https://github.com/robynitp/networkedmedia/wiki/Intro-to-CSS)
 
 ### More advanced tutorials
 * [JavaScript the right way](http://www.jstherightway.org/)
