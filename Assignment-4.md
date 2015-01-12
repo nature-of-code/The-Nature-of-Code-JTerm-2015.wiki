@@ -1,0 +1,20 @@
+1. Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/00_particle_array).  You should probably stop here, but here are some additional (more difficult) possibilities.
+  - Experiment with the resizable nature of arrays.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from an array trigger the birth of other objects? [See this example as demonstrated in class](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/02_click_and_add_objects).
+  - Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an array or a shape that moves around the screen autonomously and draws its own trail.  Can you have an array of these objects (each of which stores its own array?). [Example 1](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/03_obj_stores_history/00_history_points) [Example 2](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/03_obj_stores_history/01_history_points_clickandadd).
+  - A [String](http://shiffman.net/teaching/a2z/week1/#strings) is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charAt). We'll get into this in more detail when we look at data.
+  - An image contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of the canvas or an image.  See [this example](http://p5js.org/reference/#/p5/pixels[]) and [this one](http://p5js.org/learn/examples/Image_Pointillism.php) for some ideas.  We'll look at images and pixels more closely tomorrow.
+2. Put a link below to your sketch as well as documentation of your process.
+
+### Add Link Your Homework
+* Daniel Shiffman: [p5.js work](http://shiffman.imnyuad.com/assignment1/), [blog link](http://www.shiffman.imnyuad.com/blog/?p=1), [blog link](http://www.shiffman.imnyuad.com/blog/?p=2), etc.
+* Duru:
+* Thinh:
+* Jocelyn: 
+* Amber:
+* Eszter:
+* Benny:
+* Andrei:
+* Talha: 
+* Yanfei:
+* Antenah:
+* Abhijai: 
