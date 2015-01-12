@@ -19,4 +19,4 @@
 * Yanfei: [Planet1] (http://yz1345.imnyuad.com/assignment3/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27).
 * Antenah:
 * Abhijai: [Let it Snow] (http://ag3754.imnyuad.com/assignment3/).
-* Nkosikhona: 
+* Nkosikhona:[controlled bubbles] (http://nmm380.imnyuad.com/Assignment3/) 
