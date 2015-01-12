@@ -16,7 +16,7 @@
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 
 ### Books
-* [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke
+* [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke -- free to read online!
 * [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596000486.do)
 * [Beginning JavaScript](http://www.amazon.com/Beginning-JavaScript-Paul-Wilton/dp/0470525932), Paul Wilton and Jeremy McPeak
 * [HTML & CSS book](http://www.htmlandcssbook.com/)
