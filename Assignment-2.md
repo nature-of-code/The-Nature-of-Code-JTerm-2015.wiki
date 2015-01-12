@@ -20,7 +20,7 @@ Nkosi- How do you make a nested loop in p5.js?
 * Jocelyn: [Tree] (http://jks405.imnyuad.com/assignment2/) & [Doc] (http://jks405.imnyuad.com/blog/?p=27)
 * Amber: [Falling Snowflakes](http://an1665.imnyuad.com/assignment2/), [write-up](http://an1665.imnyuad.com/blog/?p=11)
 * Eszter: [Butterfly] (http://es3099.imnyuad.com/assignment2/), [write-up] (http://es3099.imnyuad.com/blog/?p=13)
-* Benny: [Pass when the Red retreats] (http://pyl266.imnyuad.com/Assignment%2002/), [Mini-game write-up] (http://pyl266.imnyuad.com/blog/?p=13)
+* Benny: [Pass when the Red retreats] (http://pyl266.imnyuad.com/Assignment%2002/), [Interactive Mini-game write-up] (http://pyl266.imnyuad.com/blog/?p=13)
 * Andrei: [Beach soccer(on a very windy day)](http://as8490.imnyuad.com/Assignment2/),  [write-up](http://as8490.imnyuad.com/blog/?p=7)
 * Jean:[Ring the bell] (http://jne241.imnyuad.com/Assignment%202/) ,[Write-up] (http://jne241.imnyuad.com/blog/?p=19)
 * Talha: [Tic-Tac-Toe] (http://tj626.imnyuad.com/assignment2/) , [Write-Up] (http://tj626.imnyuad.com/blog/?p=28)
