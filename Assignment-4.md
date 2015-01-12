@@ -3,6 +3,11 @@
   - Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an array or a shape that moves around the screen autonomously and draws its own trail.  Can you have an array of these objects (each of which stores its own array?). [Example 1](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/03_obj_stores_history/00_history_points) [Example 2](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/06_arrays/03_obj_stores_history/01_history_points_clickandadd).
   - A [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charAt). We'll get into this in more detail when we look at data, but [here is a tutorial you can start with](http://shiffman.net/teaching/a2z/week1/#strings).
   - An image contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of the canvas or an image.  See [this example](http://p5js.org/reference/#/p5/pixels[]) and [this one](http://p5js.org/learn/examples/Image_Pointillism.php) for some ideas.  We'll look at images and pixels more closely tomorrow.
+2. Some reading material / referances:
+    - Chapters 6 and 9 from Learning Processing cover the same concepts in the Java programming language.
+    - [Array tutorial from Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript#Arrays)
+    - [Array tutorial from JQuery](https://learn.jquery.com/javascript-101/arrays/)
+    - For a JavaScript tutorial about arrays I would suggest [Chapter 4 of Eloquent JavaScript](http://eloquentjavascript.net/04_data.html) though I would warn that it gets a bit more advanced than what we need for p5.js sketches. 
 2. Put a link below to your sketch as well as documentation of your process.
 
 ### Add Link Your Homework
