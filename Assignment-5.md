@@ -1,0 +1,4 @@
+Develop a project that uses images and pixels.  Here are some ideas:
+- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.  Here are some model examples: [Pointillism](), [Painters](), [Brightness Mirror](), [Scribbler]().
+- Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
+- Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?
