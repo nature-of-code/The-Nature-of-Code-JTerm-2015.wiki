@@ -4,6 +4,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 - Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/07_images_pixels/exercise_15_11_crossfade).
 - Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?
 
+### Links to project and blog post:
 * Duru: 
 * Thinh: 
 * Jocelyn: 
