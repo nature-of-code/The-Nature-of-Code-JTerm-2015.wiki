@@ -18,7 +18,7 @@
 * Amber: [Chaos](http://an1665.imnyuad.com/assignment4/), [write-up](http://an1665.imnyuad.com/blog/?p=33)
 * Eszter:[Still rainy London](http://es3099.imnyuad.com/assignment4/), [write-up] (http://es3099.imnyuad.com/blog/?p=50)
 * Benny: [Aquarium Bubbles] (http://pyl266.imnyuad.com/Assignment%2004%20Alt/), [Nervous Bubbles] (http://pyl266.imnyuad.com/Assignment%2004/), [Bubbles and Arrays write-up] (http://pyl266.imnyuad.com/blog/?p=30)
-* Andrei:[Apple tree - doesn't work quite as desired] (http://as8490.imnyuad.com/Assignment4/)
+* Andrei:[Apple tree - doesn't work quite as desired] (http://as8490.imnyuad.com/Assignment4/) [write-up] (http://as8490.imnyuad.com/blog/?p=13)
 * Talha: [Mouse-Trail] (http://tj626.imnyuad.com/assignment4/), [Write-up] (http://tj626.imnyuad.com/blog/?p=64)
 * Yanfei: [Swirl](http://localhost:8000/Homework/05_Swirl/), [Swirl(no trail, more particles)](http://yz1345.imnyuad.com/04_Swirl/), [Blog](http://yz1345.imnyuad.com/blog/particle-system-2/).
 * Antenah:
