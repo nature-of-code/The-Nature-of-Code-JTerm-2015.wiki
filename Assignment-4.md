@@ -12,7 +12,7 @@
 
 ### Add Link Your Homework
 * Daniel Shiffman: [p5.js work](http://shiffman.imnyuad.com/assignment1/), [blog link](http://www.shiffman.imnyuad.com/blog/?p=1), [blog link](http://www.shiffman.imnyuad.com/blog/?p=2), etc.
-* Duru: [Blurred Disco] (http://dda255.imnyuad.com/assignment4/), 
+* Duru: [Blurred Disco] (http://dda255.imnyuad.com/assignment4/), [Blog post 4] (http://dda255.imnyuad.com/blog/?p=30) 
 * Thinh: [It's raining](http://tt1091.imnyuad.com/Assignment4/), [Write-up](http://tt1091.imnyuad.com/blog/?p=34)
 * Jocelyn: 
 * Amber: [Chaos](http://an1665.imnyuad.com/assignment4/), [write-up](http://an1665.imnyuad.com/blog/?p=33)
