@@ -24,3 +24,4 @@
 * Antenah:
 * Abhijai: [Bubble Burst] (http://ag3754.imnyuad.com/assignment4/). [Documentation (in progress)] (http://ag3754.imnyuad.com/blog/?p=28).
 * Nkos'khona: [Controlled Ellipses] (http://nmm380.imnyuad.com/Assignment4/). [Documentation (in progress)]
+* Jean: [Write up- Working on it] (http://jne241.imnyuad.com/blog/?p=52)
