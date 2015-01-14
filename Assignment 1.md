@@ -27,7 +27,7 @@
 * Andrei Stoica  [sketch](http://as8490.imnyuad.com/Assignment1), [write-up](http://as8490.imnyuad.com/blog/?p=4)
 * Jean Edwards, [NYU] (http://jne241.imnyuad.com/Assignment%201/) , [Write up] (http://jne241.imnyuad.com/blog/?p=4)
 * Talha Javed: [Sketch: Android](http://tj626.imnyuad.com/assignment1/Drawing/), [Animation: Spiraling Circle](http://tj626.imnyuad.com/assignment1/Animation/), [Write-up](http://tj626.imnyuad.com/blog/nature-of-code-assignment-1-my-first-venture-into-p5-js/), [Computation] (http://tj626.imnyuad.com/blog/computation-in-my-life/)
-* Yanfei Zhang: [Star] (http://yz1345.imnyuad.com/assignment1/), [Write-up](http://yz1345.imnyuad.com/blog/?p=5)
+* Yanfei Zhang: [Star] (http://yz1345.imnyuad.com/01_Star/), [Write-up](http://yz1345.imnyuad.com/blog/?p=5)
 * Antenah: [bouncing ball] (http://atz214.imnyuad.com/Assignment%201/) [Documentation]
 (http://atz214.imnyuad.com/blog/)
 * Abhijai: [Criss Cross] (http://ag3754.imnyuad.com/assignment1/), [Documentation] (http://ag3754.imnyuad.com/blog/?p=7), [Code. Me+Computation] (http://ag3754.imnyuad.com/blog/?p=5).
