@@ -6,7 +6,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 
 ### Blog posts
 * Document your process on the above.
-* Write a response to our visit to Random International and the V&A. Some questions to consider:
+* Write a response to our visit to Random International and the V&A. Some questions to consider (you don't need to answer these, just some ideas to get you started):
    * What role does technology play in the fine art world?  Is the artwork the process, the result, the code?  What do you think about the idea of making "limited editions" of software or physical computing projects?
    * What did you like about Swarm, not like?
    * Did you visit the Science museum and if so write about any interactive experiences there?
