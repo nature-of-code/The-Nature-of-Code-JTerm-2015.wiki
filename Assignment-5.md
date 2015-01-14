@@ -2,7 +2,12 @@
 Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.  Here are some model examples: [Pointillism](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/07_images_pixels/example_15_14_Pointillism), [Painters](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/inclass/Jan13/03_painters), [Brightness Mirror](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/08_video/example_16_08_BrightnessMirror), [Scribbler](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/08_video/example_16_10_ScribblerMirror).
 - Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/07_images_pixels/exercise_15_11_crossfade).
-- Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?
+- Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?  You can use this example as a model: [https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/09_computer_vision/01_face_detection_ccv](Simple Face Detection). There are some [other new ones too](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/09_computer_vision) but note they are experimental and not as stable. 
+
+## Reading and resources:
+* [Computer Vision for Artists and Designers by Golan Levin](http://www.flong.com/texts/essays/essay_cvad/)
+* [Processing images and pixels tutorial](https://processing.org/tutorials/pixels/) -- note this uses Java syntax and also the pixel array has only one spot for each color (not 4!) so it works differently than in JavaScript.
+* [FaceTracker explained](http://makematics.com/research/facetracker/)
 
 ### Links to project and blog post:
 * Duru: 
