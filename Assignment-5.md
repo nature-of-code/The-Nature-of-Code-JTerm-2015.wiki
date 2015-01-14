@@ -4,7 +4,15 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 - Make a slideshow of images.  Take a look at this [Crossfade Effect](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/07_images_pixels/exercise_15_11_crossfade).
 - Use one of the computer vision examples to augment a video image.  Can you put glasses on a face or make Particles come out of a person's mouth, etc.?  You can use this example as a model: [https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/09_computer_vision/01_face_detection_ccv](Simple Face Detection). There are some [other new ones too](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/09_computer_vision) but note they are experimental and not as stable. 
 
-## Reading and resources:
+### Blog posts
+* Document your process on the above.
+* Write a response to our visit to Random International and the V&A. Some questions to consider:
+   * What role does technology play in the fine art world?  Is the artwork the process, the result, the code?  What do you think about the idea of making "limited editions" of software or physical computing projects?
+   * What did you like about Swarm, not like?
+   * Did you visit the Science museum and if so write about any interactive experiences there?
+   * How can software emulate nature?
+
+### Reading and resources:
 * [Computer Vision for Artists and Designers by Golan Levin](http://www.flong.com/texts/essays/essay_cvad/)
 * [Processing images and pixels tutorial](https://processing.org/tutorials/pixels/) -- note this uses Java syntax and also the pixel array has only one spot for each color (not 4!) so it works differently than in JavaScript.
 * [FaceTracker explained](http://makematics.com/research/facetracker/)
