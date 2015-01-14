@@ -17,6 +17,7 @@
 * Jean:[Tears](http://jne241.imnyuad.com/Assignment%203/), [Rain](http://jne241.imnyuad.com/Rain/),[Assignment write-up](http://jne241.imnyuad.com/blog/?p=30), [Other write-up](http://jne241.imnyuad.com/blog/?p=49)
 * Talha: [Popping Bubbles] (http://tj626.imnyuad.com/assignment3/), [Write-Up] (http://tj626.imnyuad.com/blog/?p=59)
 * Yanfei: [Planet1] (http://yz1345.imnyuad.com/03_Orbit/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27). [Blog on Turing's essay](http://yz1345.imnyuad.com/blog/what-is-the-imitation-game/).
-* Antenah:
+* Antenah:[The fountain challenge] (http://atz214.imnyuad.com/Assignment%203/). [Documentation]
+(http://atz214.imnyuad.com/blog/)
 * Abhijai: [Let it Snow] (http://ag3754.imnyuad.com/assignment3/). [Documentation] (http://ag3754.imnyuad.com/blog/?p=13). [Can machines think?] (http://ag3754.imnyuad.com/blog/?p=25)
 * Nkosikhona:[controlled bubbles] (http://nmm380.imnyuad.com/Assignment3/). [write-up] (http://nmm380.imnyuad.com/blog/?p=14) 
