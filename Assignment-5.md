@@ -25,7 +25,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Eszter: [Revival1](http://es3099.imnyuad.com/assignment5/), [Revival2](http://es3099.imnyuad.com/assignment5.1/), [Revival3](http://es3099.imnyuad.com/assignment5.2/), [Write up1](http://es3099.imnyuad.com/blog/?p=63), [Write-up2](http://es3099.imnyuad.com/blog/?p=72)
 * Benny: [Seurat's Sunday Afternoon] (http://pyl266.imnyuad.com/Assignment%2005%20Seurat/), [Van Anthonissen's hidden painting] (http://pyl266.imnyuad.com/Assignment%2005%20van%20Anthonissen/), [Swarm and Pointillism write-up] (http://pyl266.imnyuad.com/blog/?p=44)
 * Andrei: [Age of Discovery] (http://as8490.imnyuad.com/Assignment5/)
-* Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (), [Museum Visits] ()
+* Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (http://tj626.imnyuad.com/blog/?p=90), [Random International and Museum Visits] ()
 * Yanfei:
 * Antenah:
 * Abhijai:
