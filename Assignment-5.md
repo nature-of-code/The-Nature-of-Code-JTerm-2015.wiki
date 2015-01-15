@@ -29,5 +29,5 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Yanfei:
 * Antenah:
 * Abhijai:
-* Nkos'khona:
+* Nkos'khona: [New York - London skylines] (http://nmm380.imnyuad.com/Assignment5/), [Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=18&action=edit&message=6)
 * Jean:
