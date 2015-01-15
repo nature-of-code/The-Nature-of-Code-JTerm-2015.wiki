@@ -16,7 +16,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 
 ### Links to project and blog post:
 * Duru: 
-* Thinh: 
+* Thinh: [Cloudy weather](http://tt1091.imnyuad.com/Assignment6/), write-up in progress
 * Jocelyn: 
 * Amber: 
 * Eszter:
