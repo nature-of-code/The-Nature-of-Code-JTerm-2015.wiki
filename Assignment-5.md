@@ -22,7 +22,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Thinh: 
 * Jocelyn: 
 * Amber:
-* Eszter: [Revival1](http://es3099.imnyuad.com/assignment5/), [Revival2](http://es3099.imnyuad.com/assignment5.1/), [Revival3](http://es3099.imnyuad.com/assignment5.2/), [Write up1](http://es3099.imnyuad.com/blog/?p=63) [Write-up2](http://es3099.imnyuad.com/blog/?p=72)
+* Eszter: [Revival1](http://es3099.imnyuad.com/assignment5/), [Revival2](http://es3099.imnyuad.com/assignment5.1/), [Revival3](http://es3099.imnyuad.com/assignment5.2/), [Write up1](http://es3099.imnyuad.com/blog/?p=63), [Write-up2](http://es3099.imnyuad.com/blog/?p=72)
 * Benny:
 * Andrei:
 * Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (), [Museum Visits] ()
