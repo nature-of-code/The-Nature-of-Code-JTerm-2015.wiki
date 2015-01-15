@@ -26,7 +26,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Benny: [Seurat's Sunday Afternoon] (http://pyl266.imnyuad.com/Assignment%2005%20Seurat/), [Van Anthonissen's hidden painting] (http://pyl266.imnyuad.com/Assignment%2005%20van%20Anthonissen/), [Swarm and Pointillism write-up] (http://pyl266.imnyuad.com/blog/?p=44)
 * Andrei: [Age of Discovery] (http://as8490.imnyuad.com/Assignment5/)
 * Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (http://tj626.imnyuad.com/blog/?p=90), [Random International and Museum Visits] ()
-* Yanfei:
+* Yanfei: [Puppy?](http://yz1345.imnyuad.com/06_Puppy%3f/), [Paint1](http://yz1345.imnyuad.com/07_Paint/), [Paint2](http://yz1345.imnyuad.com/08_Paint2/), [Write-up](http://yz1345.imnyuad.com/blog/pixels-and-images/), [Visit to rAndom International](http://yz1345.imnyuad.com/blog/visit-to-random-international/).
 * Antenah:
 * Abhijai:
 * Nkos'khona: [New York - London skylines] (http://nmm380.imnyuad.com/Assignment5/), [Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=18&action=edit&message=6)
