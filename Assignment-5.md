@@ -23,7 +23,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Jocelyn: 
 * Amber: [Surprise](http://an1665.imnyuad.com/assignment5/), [Write-up](http://an1665.imnyuad.com/blog/?p=38), [Random International](http://an1665.imnyuad.com/blog/?p=44)
 * Eszter: [Revival1](http://es3099.imnyuad.com/assignment5/), [Revival2](http://es3099.imnyuad.com/assignment5.1/), [Revival3](http://es3099.imnyuad.com/assignment5.2/), [Write up1](http://es3099.imnyuad.com/blog/?p=63), [Write-up2](http://es3099.imnyuad.com/blog/?p=72)
-* Benny: [Seurat] (http://pyl266.imnyuad.com/Assignment%2005%20Seurat/), [Van Anthonissen's hidden painting] (http://pyl266.imnyuad.com/Assignment%2005%20van%20Anthonissen/), 
+* Benny: [Seurat's Sunday Afternoon] (http://pyl266.imnyuad.com/Assignment%2005%20Seurat/), [Van Anthonissen's hidden painting] (http://pyl266.imnyuad.com/Assignment%2005%20van%20Anthonissen/), [Swarm and Pointillism write-up] (http://pyl266.imnyuad.com/blog/?p=44)
 * Andrei: [Age of Discovery] (http://as8490.imnyuad.com/Assignment5/)
 * Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (), [Museum Visits] ()
 * Yanfei:
