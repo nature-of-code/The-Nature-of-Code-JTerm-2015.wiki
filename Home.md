@@ -4,6 +4,7 @@
 * [Assignment #3](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-3)
 * [Assignment #4](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-4)
 * [Assignment #5](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-5)
+* [Assignment #6](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-6)
 
 ## Tutorials
 * [Additional JavaScript resources](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Resources)
