@@ -3,7 +3,7 @@
   * Write a response to Stefanie and Marcin's presentation.  Some ideas:
      * What makes something a "data visualization"?
      * What qualities make up good "data visualization"?
-     * To what extent can data visualization be objective.  Should it be objective?  What is the role of the artist or designer in giving a point of view?
+     * To what extent can data visualization be objective?  Should it be objective?  What is the role of the artist or designer in telling a story about or with the data?
   * Find a data source that interests you.  Does it have what you need?  What format is it in?  Do you know how to access it?  What are some ideas you have for visualizing it?  What story do you want to tell?
   * Try getting JSON into a p5.js sketch.  You can use [any of the examples as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/10_data/01_external_data).  [Here is a list of possible data sources](https://github.com/ITPNYU/ICM-2014/wiki/Data-Links).
 
