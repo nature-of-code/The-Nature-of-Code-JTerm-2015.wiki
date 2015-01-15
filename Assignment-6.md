@@ -1,0 +1,30 @@
+### This assignment centers around data.
+* You are not required to do any programming for this assignment, but of course you can.  Your assignment should include a blog post whether you create a javascript sketch or not.  Here are some possibilities (choose one or more).
+  * Write a response to Stefanie and Marcin's presentation.  Some ideas:
+     * What makes something a "data visualization"?
+     * What qualities make up good "data visualization"?
+     * To what extent can data visualization be objective.  Should it be objective?  What is the role of the artist or designer in giving a point of view?
+  * Find a data source that interests you.  Does it have what you need?  What format is it in?  Do you know how to access it?  What are some ideas you have for visualizing it?  What story do you want to tell?
+  * Try getting JSON into a p5.js sketch.  You can use [any of the examples as a model](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/tree/master/examples/10_data/01_external_data).  [Here is a list of possible data sources](https://github.com/ITPNYU/ICM-2014/wiki/Data-Links).
+
+### Reading and resources:
+* [p5.js notes: Loading-external-files:-AJAX,-XML,-JSON](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+* [Robyn's Instagram API How To](https://github.com/robynitp/networkedmedia/wiki/Instagram-API-How-to)
+* [Artistic Data Visualization: Beyond Visual Analytics by
+Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovis.pdf)
+* [Flowing Data](http://flowingdata.com/)
+
+### Links to project and blog post:
+* Duru: 
+* Thinh: 
+* Jocelyn: 
+* Amber: 
+* Eszter:
+* Benny: 
+* Andrei:
+* Talha: 
+* Yanfei:
+* Antenah:
+* Abhijai:
+* Nkos'khona:
+* Jean:
