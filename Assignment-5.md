@@ -25,7 +25,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Eszter:
 * Benny: 
 * Andrei:
-* Talha:
+* Talha: [Slide-show with different Transition Effects] (http://tj626.imnyuad.com/assignment5/), [Write-up] (), [Museum Visits] ()
 * Yanfei:
 * Antenah:
 * Abhijai:
