@@ -23,7 +23,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Benny: [Data Illustration-Plato's Cave write-up] (http://pyl266.imnyuad.com/blog/?p=68)
 * Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
 * Talha: 
-* Yanfei:
+* Yanfei: [blog] (http://yz1345.imnyuad.com/blog/data-visualization/)
 * Antenah:
 * Abhijai:
 * Nkos'khona:[Stefanie and Marcin's presentation Response] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=22&action=edit&message=6)
