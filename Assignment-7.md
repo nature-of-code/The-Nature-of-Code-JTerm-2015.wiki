@@ -8,14 +8,16 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force in Processing, but feel free to think more abstractly)
 
 ### Reading and resources:
-* [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
-* [Nature of Code Chapter 2](http://natureofcode.com/book/chapter-2-forces/)
 * Computational Beauty of Nature: introduction
 * Computational Beauty of Nature: Chapter 16
+* [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
+* [Nature of Code Chapter 2](http://natureofcode.com/book/chapter-2-forces/)
 * If you want to use a physics engine like box2d or toxiclibs I would suggest reading [Chapter 5](http://natureofcode.com/book/chapter-5-physics-libraries/) as well. 
-* There are also the [Nature of Code videos](https://vimeo.com/channels/natureofcode).
+* You might want to look ahead nature of code chapters 6 - 9 as well.  We'll be going over this material on Monday.
+* There are also the [Nature of Code videos](https://vimeo.com/channels/natureofcode) if you prefer this over reading.
 
 ### Links to sketch and blog post:
+* Include in your blog post documentation of your Processing sketch and any thoughts on the above reading materials. 
 * Duru:
 * Thinh:
 * Jocelyn: 
