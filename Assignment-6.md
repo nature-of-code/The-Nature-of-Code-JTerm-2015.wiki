@@ -20,7 +20,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Jocelyn: 
 * Amber: 
 * Eszter: [Blog post] (http://es3099.imnyuad.com/blog/?p=88) 
-* Benny: 
+* Benny: [Data Visualization-Plato's Cave write-up] (http://pyl266.imnyuad.com/blog/?p=68)
 * Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
 * Talha: 
 * Yanfei:
