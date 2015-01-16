@@ -15,7 +15,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * [Flowing Data](http://flowingdata.com/)
 
 ### Links to project and blog post:
-* Duru: 
+* Duru: [Blog post 6] (http://dda255.imnyuad.com/blog/?p=51)
 * Thinh: [Cloudy weather](http://tt1091.imnyuad.com/Assignment6/), [write-up](http://tt1091.imnyuad.com/blog/?p=42)
 * Jocelyn: 
 * Amber: [Data Visualization](http://an1665.imnyuad.com/blog/?p=52)
