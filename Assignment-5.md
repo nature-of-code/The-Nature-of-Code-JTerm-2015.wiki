@@ -29,5 +29,5 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Yanfei: [Puppy?](http://yz1345.imnyuad.com/06_Puppy%3f/), [Paint1](http://yz1345.imnyuad.com/07_Paint/), [Paint2](http://yz1345.imnyuad.com/08_Paint2/), [Write-up](http://yz1345.imnyuad.com/blog/pixels-and-images/), [Visit to rAndom International](http://yz1345.imnyuad.com/blog/visit-to-random-international/).
 * Antenah:
 * Abhijai: [Software Mirror] (http://ag3754.imnyuad.com/assignment5/). [Documentation](http://ag3754.imnyuad.com/blog/?p=40). [Museum explorations] (http://ag3754.imnyuad.com/blog/?p=42).
-* Nkos'khona: [New York - London skylines] (http://nmm380.imnyuad.com/Assignment5/), [Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=18&action=edit&message=6)
+* Nkos'khona: [New York - London skylines] (http://nmm380.imnyuad.com/Assignment5/), [Write-up] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=18&action=edit&message=6)
 * Jean:
