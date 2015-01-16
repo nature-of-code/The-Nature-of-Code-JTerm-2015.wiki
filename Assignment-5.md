@@ -30,4 +30,4 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * Antenah:
 * Abhijai: [Software Mirror] (http://ag3754.imnyuad.com/assignment5/). [Documentation](http://ag3754.imnyuad.com/blog/?p=40). [Museum explorations] (http://ag3754.imnyuad.com/blog/?p=42).
 * Nkos'khona: [New York - London skylines] (http://nmm380.imnyuad.com/Assignment5/), [Write-up] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=18&action=edit&message=6)
-* Jean:
+* Jean: [Image loading] (http://jne241.imnyuad.com/Assignment%205-%20Picture/), [Video censorship] (http://jne241.imnyuad.com/Assignment%205-%20Video/), [Assignment write-up] (http://jne241.imnyuad.com/blog/?p=63), [Museum trip write-up] (http://jne241.imnyuad.com/blog/?p=73)
