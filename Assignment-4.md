@@ -20,7 +20,7 @@
 * Benny: [Aquarium Bubbles] (http://pyl266.imnyuad.com/Assignment%2004%20Alt/), [Nervous Bubbles] (http://pyl266.imnyuad.com/Assignment%2004/), [Bubbles and Arrays write-up] (http://pyl266.imnyuad.com/blog/?p=30)
 * Andrei:[Apple tree - doesn't work quite as desired] (http://as8490.imnyuad.com/Assignment4/), [write-up] (http://as8490.imnyuad.com/blog/?p=13)
 * Talha: [Mouse-Trail] (http://tj626.imnyuad.com/assignment4/), [Write-up] (http://tj626.imnyuad.com/blog/?p=64)
-* Yanfei: [Swirl](http://localhost:8000/Homework/05_Swirl/), [Swirl(no trail, more particles)](http://yz1345.imnyuad.com/04_Swirl/), [Blog](http://yz1345.imnyuad.com/blog/particle-system-2/).
+* Yanfei: [Swirl](http://yz1345.imnyuad.com/05_Swirl/), [Swirl(no trail, more particles)](http://yz1345.imnyuad.com/04_Swirl/), [Blog](http://yz1345.imnyuad.com/blog/particle-system-2/).
 * Antenah:
 * Abhijai: [Bubble Burst] (http://ag3754.imnyuad.com/assignment4/). [Documentation (in progress)] (http://ag3754.imnyuad.com/blog/?p=28).
 * Nkos'khona: [Controlled Ellipses] (http://nmm380.imnyuad.com/Assignment4/). [Documentation] (http://nmm380.imnyuad.com/blog/?p=16)
