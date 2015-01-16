@@ -1,4 +1,4 @@
-### Vectors and Forces
+### Vectors and Forces (due Mon, Jan 19)
 Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are some ideas:
 * Convert something you did previously to using vectors.
 * Simulate motion affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object with an array?
