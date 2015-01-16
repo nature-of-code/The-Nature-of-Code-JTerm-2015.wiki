@@ -27,4 +27,4 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Antenah:
 * Abhijai:
 * Nkos'khona:[Stefanie and Marcin's presentation Response] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=22&action=edit&message=6)
-* Jean: [Write-up] (http://jne241.imnyuad.com/blog/?p=78)
+* Jean: [Data visualization blog post] (http://jne241.imnyuad.com/blog/?p=78)
