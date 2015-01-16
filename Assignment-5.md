@@ -18,7 +18,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 * [FaceTracker explained](http://makematics.com/research/facetracker/)
 
 ### Links to project and blog post:
-* Duru: 
+* Duru: [Beatles] (http://dda255.imnyuad.com/assignment5/), [Bike] (http://dda255.imnyuad.com/bike/), Write up 5 [
 * Thinh: [Flashlight](http://tt1091.imnyuad.com/Assignment5/Flashlight/), [Marauder's webcam](http://tt1091.imnyuad.com/Assignment5/Pointilism%20webcam/), [write-up in progress](http://tt1091.imnyuad.com/blog/?p=38)
 * Jocelyn: 
 * Amber: [Surprise](http://an1665.imnyuad.com/assignment5/), [Write-up](http://an1665.imnyuad.com/blog/?p=38), [Random International](http://an1665.imnyuad.com/blog/?p=44)
