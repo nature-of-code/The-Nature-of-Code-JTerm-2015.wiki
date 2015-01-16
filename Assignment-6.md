@@ -21,7 +21,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Amber: 
 * Eszter:
 * Benny: 
-* Andrei:
+* Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
 * Talha: 
 * Yanfei:
 * Antenah:
