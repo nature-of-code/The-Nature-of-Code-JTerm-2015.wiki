@@ -19,7 +19,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Thinh: [Cloudy weather](http://tt1091.imnyuad.com/Assignment6/), [write-up](http://tt1091.imnyuad.com/blog/?p=42)
 * Jocelyn: 
 * Amber: 
-* Eszter:
+* Eszter: [Blog post] (http://es3099.imnyuad.com/blog/?p=88) 
 * Benny: 
 * Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
 * Talha: 
