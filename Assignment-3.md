@@ -15,7 +15,7 @@
 * Benny: [Rising Bubbles] (http://pyl266.imnyuad.com/Assignment%2003/), [Thoughts on Computing Machinery and Intelligence write-up] (http://pyl266.imnyuad.com/blog/?p=23)
 * Andrei: [Everchanging rainbow] (http://as8490.imnyuad.com/Assignment3/), [write-up] (http://as8490.imnyuad.com/blog/?p=11)
 * Jean:[Tears](http://jne241.imnyuad.com/Assignment%203/), [Rain](http://jne241.imnyuad.com/Rain/),[Assignment write-up](http://jne241.imnyuad.com/blog/?p=30), [Other write-up](http://jne241.imnyuad.com/blog/?p=49)
-* Talha: [Popping Bubbles] (http://tj626.imnyuad.com/assignment3/), [Write-Up] (http://tj626.imnyuad.com/blog/?p=59)
+* Talha: [Popping Bubbles] (http://tj626.imnyuad.com/assignment3/), [Write-Up] (http://tj626.imnyuad.com/blog/?p=59), [The Imitation Game and Bletchley Park] (http://tj626.imnyuad.com/blog/?p=178)
 * Yanfei: [Planet1] (http://yz1345.imnyuad.com/03_Orbit/). [Write-up] (http://yz1345.imnyuad.com/blog/?p=27). [Blog on Turing's essay](http://yz1345.imnyuad.com/blog/what-is-the-imitation-game/).
 * Antenah:[The fountain challenge] (http://atz214.imnyuad.com/Assignment%203/). [Documentation]
 (http://atz214.imnyuad.com/blog/)
