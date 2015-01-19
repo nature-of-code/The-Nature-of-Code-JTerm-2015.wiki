@@ -28,6 +28,6 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Talha: [Bubbles with Box2d library] (http://tj626.imnyuad.com/assignment7/), [Write-up] (http://tj626.imnyuad.com/blog/?p=191)
 * Yanfei: [Explosion] (http://yz1345.imnyuad.com/09_Vector/), [Blog] (http://yz1345.imnyuad.com/blog/vectors-and-forces/).
 * Antenah:
-* Abhijai:
+* Abhijai: [Let it rain.] (http://ag3754.imnyuad.com/assignment7/).
 * Nkos'khona:[Air Balloons] (http://nmm380.imnyuad.com/Assignment6/), [Physics Engine Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=30&action=edit&message=6)
 * Jean:
