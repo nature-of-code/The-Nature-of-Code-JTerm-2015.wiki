@@ -29,5 +29,5 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Yanfei:
 * Antenah:
 * Abhijai:
-* Nkos'khona:
+* Nkos'khona:[Air Balloon] (http://nmm380.imnyuad.com/Assignment6/), [Physics Engine] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=30&action=edit&message=6)
 * Jean:
