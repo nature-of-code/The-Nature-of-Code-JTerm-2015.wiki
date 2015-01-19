@@ -24,7 +24,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
 * Talha: [Write-Up] (http://tj626.imnyuad.com/blog/?p=171)
 * Yanfei: [Blog post] (http://yz1345.imnyuad.com/blog/data-visualization/)
-* Antenah: 
+* Antenah:[personal info](http://atz214.imnyuad.com/Assignment%206/).
 * Abhijai: [Data.] (http://ag3754.imnyuad.com/blog/?p=44).
 * Nkos'khona:[Stefanie and Marcin's presentation Response] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=22&action=edit&message=6)
 * Jean: [Data visualization blog post] (http://jne241.imnyuad.com/blog/?p=78)
