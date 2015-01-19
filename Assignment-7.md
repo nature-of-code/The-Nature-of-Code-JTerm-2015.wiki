@@ -22,7 +22,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Thinh:
 * Jocelyn: 
 * Amber: 
-* Eszter:
+* Eszter: [Rainy London with vectors] (http://es3099.imnyuad.com/assignment7/), [write-up] (http://es3099.imnyuad.com/blog/?p=94) 
 * Benny: [Sorting] (http://pyl266.imnyuad.com/Assignment%2007/)
 * Andrei:
 * Talha: 
