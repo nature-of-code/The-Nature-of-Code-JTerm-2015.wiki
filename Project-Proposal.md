@@ -22,7 +22,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * [Chess Revisualized](http://www.aantiks.com/2013/11/chess-revisualized/), Aankit
 
 ### Links to sketch and blog post:
-* Duru:
+* Duru: [Final project proposal] (http://dda255.imnyuad.com/blog/?p=59)
 * Thinh:
 * Jocelyn: 
 * Amber: 
