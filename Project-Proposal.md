@@ -31,7 +31,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Andrei:
 * Talha: 
 * Yanfei:
-* Antenah:
+* Antenah:[Final project proposal](http://atz214.imnyuad.com/blog/)
 * Abhijai:
 * Nkos'khona:
 * Jean:
