@@ -30,7 +30,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Benny: [Final Project Proposal] (http://pyl266.imnyuad.com/blog/?p=94)
 * Andrei:[Tower of Hanoi] (http://as8490.imnyuad.com/blog/?p=31)
 * Talha: [Final Project Proposal] (http://tj626.imnyuad.com/blog/?p=198)
-* Yanfei:
+* Yanfei: [Project Proposal] (http://yz1345.imnyuad.com/blog/project-proposal-timelapse-in-london/)
 * Antenah:[Final project proposal](http://atz214.imnyuad.com/blog/)
 * Abhijai: [Final project proposal] (http://ag3754.imnyuad.com/blog/?p=51).
 * Nkos'khona:[Final Project Proposal] (http://nmm380.imnyuad.com/blog/?p=35&preview=true&preview_id=35&preview_nonce=5f83d4c556)
