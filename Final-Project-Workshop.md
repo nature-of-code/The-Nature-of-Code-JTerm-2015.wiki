@@ -2,7 +2,7 @@ Wednesday, Jan 21st is just day to work at Bedford Square on your projects and I
 
 ### 10 am - 12:30 pm
 * Andrei
-* put your name here
+* Abhijai
 * etc.
 
 ### 1:30 pm - 4 pm
