@@ -27,7 +27,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Jocelyn: 
 * Amber: 
 * Eszter:
-* Benny:
+* Benny: [Final Project Proposal] (http://pyl266.imnyuad.com/blog/?p=94)
 * Andrei:
 * Talha: 
 * Yanfei:
