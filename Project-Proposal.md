@@ -25,7 +25,7 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Duru: [Final project proposal] (http://dda255.imnyuad.com/blog/?p=59)
 * Thinh: [Proposal] (http://jks405.imnyuad.com/blog/?p=51)
 * Jocelyn: [Proposal] (http://jks405.imnyuad.com/blog/?p=51) 
-* Amber: 
+* Amber: [Final Project Proposal] (http://an1665.imnyuad.com/blog/?p=67)
 * Eszter:[Final Project Proposal] (http://es3099.imnyuad.com/blog/?p=103) 
 * Benny: [Final Project Proposal] (http://pyl266.imnyuad.com/blog/?p=94)
 * Andrei:[Tower of Hanoi] (http://as8490.imnyuad.com/blog/?p=31)
