@@ -23,8 +23,8 @@ Create a blog post documenting your idea for a final project and be prepared to 
 
 ### Links to sketch and blog post:
 * Duru: [Final project proposal] (http://dda255.imnyuad.com/blog/?p=59)
-* Thinh:
-* Jocelyn: 
+* Thinh: [Proposal] (http://jks405.imnyuad.com/blog/?p=51)
+* Jocelyn: [Proposal] (http://jks405.imnyuad.com/blog/?p=51) 
 * Amber: 
 * Eszter:[Final Project Proposal] (http://es3099.imnyuad.com/blog/?p=103) 
 * Benny: [Final Project Proposal] (http://pyl266.imnyuad.com/blog/?p=94)
@@ -34,4 +34,4 @@ Create a blog post documenting your idea for a final project and be prepared to 
 * Antenah:[Final project proposal](http://atz214.imnyuad.com/blog/)
 * Abhijai: [Final project proposal] (http://ag3754.imnyuad.com/blog/?p=51).
 * Nkos'khona:[Final Project Proposal] (http://nmm380.imnyuad.com/blog/?p=35&preview=true&preview_id=35&preview_nonce=5f83d4c556)
-* Jean:
+* Jean: [Proposal] (http://jks405.imnyuad.com/blog/?p=51)
