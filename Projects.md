@@ -1,0 +1,34 @@
+### Final Projects
+_**The due date for the project is Thursday, Jan 22nd, however if you would like a few more days to complete the blog documentation that is absolutely fine.**_
+
+Add your name below with a link to your project running online and a blog post documenting your work It's up to you to figure out how to best document your project, but I suggest you include the following:
+* Title
+* Brief written description (describe your process, what inspired you, what you struggled with, etc)
+* What are your next steps if you had more time?
+* What did you learn from "testing" your project with users (if you write your post after tomorrow).
+* Visual Documentation: screenshots, git animation, video, sketches, etc.
+* References: links to related projects, code samples, etc.
+* Code citations (what examples and libraries did you use?)
+* Link to running project
+
+### Schedule for day:
+* 10:00 am -- arrive and last minute questions, etc.
+* 10:30 am -- project presentations (~10 minutes each)
+* 12:00 pm -- break and course evaluations
+* 12:30 pm -- exhibition and lunch
+
+
+### Links to sketch and blog post:
+* Duru: 
+* Thinh:
+* Jocelyn: 
+* Amber:
+* Eszter:
+* Benny:
+* Andrei:
+* Talha: 
+* Yanfei:
+* Antenah:
+* Abhijai:
+* Nkos'khona:
+* Jean:
