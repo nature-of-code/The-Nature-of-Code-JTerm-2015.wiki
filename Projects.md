@@ -1,7 +1,5 @@
 ### Final Projects
-_**The due date for the project is Thursday, Jan 22nd, however if you would like a few more days to complete the blog documentation that is absolutely fine.**_
-
-Add your name below with a link to your project running online and a blog post documenting your work It's up to you to figure out how to best document your project, but I suggest you include the following:
+_**The due date for the project is Thursday, Jan 22nd, however if you would like a few more days to complete the blog documentation that is absolutely fine.**_  Add a link to your project running online and a blog post documenting your work.  It's up to you to figure out how to best document your project, if you are looking for some ideas here are some things to include.
 * Title
 * Brief written description (describe your process, what inspired you, what you struggled with, etc)
 * What are your next steps if you had more time?
