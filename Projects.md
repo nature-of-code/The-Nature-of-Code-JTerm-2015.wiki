@@ -30,3 +30,5 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Abhijai:
 * Nkos'khona:
 * Jean:
+
+(If you are collaborating you should each have your own blog post though you are welcome to reference your collaborators' content as part of your documentation.)
