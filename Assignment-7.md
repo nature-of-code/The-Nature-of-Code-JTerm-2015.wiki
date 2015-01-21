@@ -30,4 +30,4 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Antenah:
 * Abhijai:
 * Nkos'khona:[Air Balloons] (http://nmm380.imnyuad.com/Assignment6/), [Physics Engine Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=30&action=edit&message=6)
-* Jean:
+* Jean: [Rain with physics] (http://jne241.imnyuad.com/Rain%20with%20physics/), [Write-up] (http://jne241.imnyuad.com/blog/?p=81)
