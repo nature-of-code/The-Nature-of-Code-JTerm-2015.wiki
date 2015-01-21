@@ -9,6 +9,7 @@ Wednesday, Jan 21st is just day to work at Bedford Square on your projects and I
 ### 1:30 pm - 4 pm
 * Jocelyn
 * Duru
+* Amber, Yanfei, Eszti
 * etc.
 
 
