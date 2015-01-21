@@ -6,7 +6,7 @@ Wednesday, Jan 21st is just day to work at Bedford Square on your projects and I
 * etc.
 
 ### 1:30 pm - 4 pm
-* put your name here
+* Jocelyn
 * put your name here
 * etc.
 
