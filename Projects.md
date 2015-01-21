@@ -22,7 +22,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Jocelyn: 
 * Amber:
 * Eszter:
-* Benny:
+* Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project/)
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/)
 * Talha: 
 * Yanfei:
