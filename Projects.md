@@ -17,7 +17,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 
 
 ### Links to sketch and blog post:
-* Duru: 
+* Duru: [Mini-travelogue: London] (http://dda255.imnyuad.com/finalproject/)
 * Thinh:
 * Jocelyn: 
 * Amber:
