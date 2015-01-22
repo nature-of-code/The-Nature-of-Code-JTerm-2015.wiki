@@ -22,7 +22,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 * Eszter: [Blog post] (http://es3099.imnyuad.com/blog/?p=88) 
 * Benny: [Data Illustration-Plato's Cave write-up] (http://pyl266.imnyuad.com/blog/?p=68)
 * Andrei:[write-up] (http://as8490.imnyuad.com/blog/?p=26)
-* Talha: [Write-Up] (http://tj626.imnyuad.com/blog/?p=171), [Data Visualization in Today's World] (http://tj626.imnyuad.com/blog/?p=223)
+* Talha: [Write-Up: Football Standings] (http://tj626.imnyuad.com/blog/?p=171), [Data Visualization in Today's World] (http://tj626.imnyuad.com/blog/?p=223)
 * Yanfei: [Blog post] (http://yz1345.imnyuad.com/blog/data-visualization/)
 * Antenah:[Personal info](http://atz214.imnyuad.com/Assignment%206/).[Presentation Reflection]
 (http://atz214.imnyuad.com/blog/?p=29)
