@@ -20,7 +20,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Duru: [Mini-travelogue: London] (http://dda255.imnyuad.com/finalproject/)
 * Thinh:
 * Jocelyn: 
-* Amber:
+* Amber: [Time Lapse London] (http://an1665.imnyuad.com/final/)
 * Eszter:
 * Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project/)
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/), [Write-up] (http://as8490.imnyuad.com/blog/?p=39)
