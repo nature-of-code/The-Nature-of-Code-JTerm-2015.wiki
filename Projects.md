@@ -28,7 +28,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/)
 * Antenah:
 * Abhijai:
-* Nkos'khona:
+* Nkos'khona:[Global Warming] (http://nmm380.imnyuad.com/Project/)
 * Jean:
 
 (If you are collaborating you should each have your own blog post though you are welcome to reference your collaborators' content as part of your documentation.)
