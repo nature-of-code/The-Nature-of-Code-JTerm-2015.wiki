@@ -25,7 +25,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project/)
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/), [Write-up] (http://as8490.imnyuad.com/blog/?p=39)
 * Talha: 
-* Yanfei:
+* Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/)
 * Antenah:
 * Abhijai:
 * Nkos'khona:
