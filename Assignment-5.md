@@ -20,7 +20,7 @@ Note this is due Thursday, Jan 15.  If you are stuck here are some ideas:
 ### Links to project and blog post:
 * Duru: [Beatles] (http://dda255.imnyuad.com/assignment5/), [Bike] (http://dda255.imnyuad.com/bike/), [Write up 5] (http://dda255.imnyuad.com/blog/?p=40)
 * Thinh: [Flashlight](http://tt1091.imnyuad.com/Assignment5/Flashlight/), [Marauder's webcam](http://tt1091.imnyuad.com/Assignment5/Pointilism%20webcam/), [write-up in progress](http://tt1091.imnyuad.com/blog/?p=38)
-* Jocelyn: 
+* Jocelyn: [Portrait] (http://jks405.imnyuad.com/assignment5), [Blog] (http://jks405.imnyuad.com/blog/?p=69)
 * Amber: [Surprise](http://an1665.imnyuad.com/assignment5/), [Write-up](http://an1665.imnyuad.com/blog/?p=38), [Random International](http://an1665.imnyuad.com/blog/?p=44)
 * Eszter: [Revival1](http://es3099.imnyuad.com/assignment5/), [Revival2](http://es3099.imnyuad.com/assignment5.1/), [Revival3](http://es3099.imnyuad.com/assignment5.2/), [Write up1](http://es3099.imnyuad.com/blog/?p=63), [Write-up2](http://es3099.imnyuad.com/blog/?p=72)
 * Benny: [Seurat's Sunday Afternoon] (http://pyl266.imnyuad.com/Assignment%2005%20Seurat/), [Van Anthonissen's hidden painting] (http://pyl266.imnyuad.com/Assignment%2005%20van%20Anthonissen/), [Swarm and Pointillism write-up] (http://pyl266.imnyuad.com/blog/?p=44)
