@@ -9,7 +9,7 @@
 * Daniel Shiffman: [p5.js work](http://shiffman.imnyuad.com/assignment1/), [blog link](http://www.shiffman.imnyuad.com/blog/?p=1), [blog link](http://www.shiffman.imnyuad.com/blog/?p=2), etc.
 * Duru: [Dartboard in the Pub] (http://dda255.imnyuad.com/assignment3/) and [write-up 3] (http://dda255.imnyuad.com/blog/?p=24)
 * Thinh: [Cloudy](http://tt1091.imnyuad.com/Assignment3/Cloud/) and [cloudier](http://tt1091.imnyuad.com/Assignment3/Cloud_array/), [write-up]( http://tt1091.imnyuad.com/blog/?p=30)
-* Jocelyn: 
+* Jocelyn: [Trees] (http://jks405.imnyuad.com/assignment3), [Branches] (http://jks405.imnyuad.com/assignment3/branches), [Candlesticks?] (http://jks405.imnyuad.com/assignment3/random),  [Post] (http://jks405.imnyuad.com/blog/?p=40)
 * Amber: [Falling Snowflakes](http://an1665.imnyuad.com/assignment3/), [Write-up](http://an1665.imnyuad.com/blog/?p=24), [Bletchley Park and Alan Turing](http://an1665.imnyuad.com/blog/?p=29)
 * Eszter:[Rainy London] (http://es3099.imnyuad.com/assignment3/), [write-up1] (http://es3099.imnyuad.com/blog/?p=28), [write-up2] (http://es3099.imnyuad.com/blog/?p=33)
 * Benny: [Rising Bubbles] (http://pyl266.imnyuad.com/Assignment%2003/), [Thoughts on Computing Machinery and Intelligence write-up] (http://pyl266.imnyuad.com/blog/?p=23)
