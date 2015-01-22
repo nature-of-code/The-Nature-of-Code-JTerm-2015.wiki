@@ -22,7 +22,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Jocelyn: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/)
 * Amber: [Time Lapse London] (http://an1665.imnyuad.com/final/)
 * Eszter:[Timelapse London] (http://es3099.imnyuad.com/Finalproject/), [Write-up] (http://es3099.imnyuad.com/blog/?p=111)
-* Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project/)
+* Benny: [Smoky Truth] http://pyl266.imnyuad.com/Final%20Project%20Revision/
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/), [Write-up] (http://as8490.imnyuad.com/blog/?p=39)
 * Talha: [Barclays Premier League 2014/15] (http://tj626.imnyuad.com/final_project/)
 * Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/)
