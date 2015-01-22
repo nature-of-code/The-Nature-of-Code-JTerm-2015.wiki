@@ -14,7 +14,7 @@
 * Daniel Shiffman: [p5.js work](http://shiffman.imnyuad.com/assignment1/), [blog link](http://www.shiffman.imnyuad.com/blog/?p=1), [blog link](http://www.shiffman.imnyuad.com/blog/?p=2), etc.
 * Duru: [Blurred Disco] (http://dda255.imnyuad.com/assignment4/), [Blog post 4] (http://dda255.imnyuad.com/blog/?p=30) 
 * Thinh: [It's raining](http://tt1091.imnyuad.com/Assignment4/), [Write-up](http://tt1091.imnyuad.com/blog/?p=34)
-* Jocelyn: 
+* Jocelyn: [Ghosting] (http://jks405.imnyuad.com/assignment4), [Post] (http://jks405.imnyuad.com/blog/?p=60)
 * Amber: [Chaos](http://an1665.imnyuad.com/assignment4/), [write-up](http://an1665.imnyuad.com/blog/?p=33)
 * Eszter:[Still rainy London](http://es3099.imnyuad.com/assignment4/), [write-up] (http://es3099.imnyuad.com/blog/?p=50)
 * Benny: [Aquarium Bubbles] (http://pyl266.imnyuad.com/Assignment%2004%20Alt/), [Nervous Bubbles] (http://pyl266.imnyuad.com/Assignment%2004/), [Bubbles and Arrays write-up] (http://pyl266.imnyuad.com/blog/?p=30)
