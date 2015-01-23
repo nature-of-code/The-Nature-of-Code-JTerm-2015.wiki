@@ -17,7 +17,7 @@ Fernanda B. Viégas and Martin Wattenberg](http://hint.fm/papers/artistic-infovi
 ### Links to project and blog post:
 * Duru: [Blog post 6] (http://dda255.imnyuad.com/blog/?p=51)
 * Thinh: [Cloudy weather](http://tt1091.imnyuad.com/Assignment6/), [write-up](http://tt1091.imnyuad.com/blog/?p=42)
-* Jocelyn: 
+* Jocelyn: [Post] (http://jks405.imnyuad.com/blog/?p=80)
 * Amber: [Data Visualization](http://an1665.imnyuad.com/blog/?p=52)
 * Eszter: [Blog post] (http://es3099.imnyuad.com/blog/?p=88) 
 * Benny: [Data Illustration-Plato's Cave write-up] (http://pyl266.imnyuad.com/blog/?p=68)
