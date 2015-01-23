@@ -27,7 +27,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Talha: [Barclays Premier League 2014/15] (http://tj626.imnyuad.com/final_project/), [Write-up] (http://tj626.imnyuad.com/blog/?p=247)
 * Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/)
 * Antenah:[Shooting Star Challenge](http://atz214.imnyuad.com/Final%20Project%20/)
-* Abhijai: [p5Graph] (ag3754.imnyuad.com/p5Graph)
+* Abhijai: [p5Graph] (http://ag3754.imnyuad.com/p5Graph), [Documentation] (http://ag3754.imnyuad.com/blog/?p=65).
 * Nkos'khona:[Global Warming] (http://nmm380.imnyuad.com/Project/)
 * Jean: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/)
 
