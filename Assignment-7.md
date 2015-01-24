@@ -27,7 +27,8 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Andrei: [Beach soccer with vectors] (http://as8490.imnyuad.com/Assignment7), [write-up] (http://as8490.imnyuad.com/blog/?p=29)
 * Talha: [Bubbles with Box2d library] (http://tj626.imnyuad.com/assignment7/), [Write-up] (http://tj626.imnyuad.com/blog/?p=191)
 * Yanfei: [Explosion] (http://yz1345.imnyuad.com/09_Vector/), [Blog] (http://yz1345.imnyuad.com/blog/vectors-and-forces/).
-* Antenah:
+* Antenah:[Shooting stars,vectors added](http://atz214.imnyuad.com/Assignment%207/),[Documentation]
+(http://atz214.imnyuad.com/Assignment%207/)
 * Abhijai:
 * Nkos'khona:[Air Balloons] (http://nmm380.imnyuad.com/Assignment6/), [Physics Engine Write-up in progress] (http://nmm380.imnyuad.com/blog/wp-admin/post.php?post=30&action=edit&message=6)
 * Jean: [Rain with physics] (http://jne241.imnyuad.com/Rain%20with%20physics/), [Write-up] (http://jne241.imnyuad.com/blog/?p=81)
