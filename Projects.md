@@ -29,6 +29,6 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Antenah:[Shooting Star Challenge](http://atz214.imnyuad.com/Final%20Project%20/)
 * Abhijai: [p5Graph] (http://ag3754.imnyuad.com/p5Graph), [Documentation] (http://ag3754.imnyuad.com/blog/?p=65).
 * Nkos'khona:[Global Warming] (http://nmm380.imnyuad.com/Project/)
-* Jean: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/)
+* Jean: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/), [Write-up] (http://jne241.imnyuad.com/blog/?p=85)
 
 (If you are collaborating you should each have your own blog post though you are welcome to reference your collaborators' content as part of your documentation.)
