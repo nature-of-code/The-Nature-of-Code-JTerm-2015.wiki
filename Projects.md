@@ -20,7 +20,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Duru: [Mini-travelogue: London] (http://dda255.imnyuad.com/finalproject/), [write-up] (http://dda255.imnyuad.com/blog/?p=80)
 * Thinh:[Pathogen game] (http://jne241.imnyuad.com/Final%20project/), [write-up](http://tt1091.imnyuad.com/blog/?p=55)
 * Jocelyn: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/)
-* Amber: [Time Lapse London] (http://an1665.imnyuad.com/final/)
+* Amber: [Time Lapse London] (http://an1665.imnyuad.com/final/), [Write-up](http://an1665.imnyuad.com/blog/?p=73)
 * Eszter:[Timelapse London] (http://es3099.imnyuad.com/Finalproject/), [Write-up] (http://es3099.imnyuad.com/blog/?p=111)
 * Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project%20Revision/), [Final Project Reflection write-up] (http://pyl266.imnyuad.com/blog/?p=111)
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/), [Write-up] (http://as8490.imnyuad.com/blog/?p=39)
