@@ -18,7 +18,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 
 ### Links to sketch and blog post:
 * Duru: [Mini-travelogue: London] (http://dda255.imnyuad.com/finalproject/), [write-up] (http://dda255.imnyuad.com/blog/?p=80)
-* Thinh:[Pathogen game] (http://jne241.imnyuad.com/Final%20project/), [write-up in progress](http://tt1091.imnyuad.com/blog/?p=55)
+* Thinh:[Pathogen game] (http://jne241.imnyuad.com/Final%20project/), [write-up](http://tt1091.imnyuad.com/blog/?p=55)
 * Jocelyn: [Pathogen game] (http://jne241.imnyuad.com/Final%20project/)
 * Amber: [Time Lapse London] (http://an1665.imnyuad.com/final/)
 * Eszter:[Timelapse London] (http://es3099.imnyuad.com/Finalproject/), [Write-up] (http://es3099.imnyuad.com/blog/?p=111)
