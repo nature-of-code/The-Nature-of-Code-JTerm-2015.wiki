@@ -25,7 +25,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Benny: [Smoky Truth] (http://pyl266.imnyuad.com/Final%20Project%20Revision/), [Final Project Reflection write-up] (http://pyl266.imnyuad.com/blog/?p=111)
 * Andrei: [Tower of Hanoi](http://as8490.imnyuad.com/FinalProject/), [Write-up] (http://as8490.imnyuad.com/blog/?p=39)
 * Talha: [Barclays Premier League 2014/15] (http://tj626.imnyuad.com/final_project/), [Write-up] (http://tj626.imnyuad.com/blog/?p=247)
-* Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/)
+* Yanfei: [Timelapse London] (http://yz1345.imnyuad.com/10_Timelapse_london/), [Write-up] (http://yz1345.imnyuad.com/blog/final-project-timelapse-london/).
 * Antenah:[Shooting Star Challenge](http://atz214.imnyuad.com/Final%20Project%20/)
 * Abhijai: [p5Graph] (http://ag3754.imnyuad.com/p5Graph), [Documentation] (http://ag3754.imnyuad.com/blog/?p=65).
 * Nkos'khona:[Global Warming] (http://nmm380.imnyuad.com/Project/)
