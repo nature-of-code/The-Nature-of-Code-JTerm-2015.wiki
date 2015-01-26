@@ -4,7 +4,7 @@ _**The due date for the project is Thursday, Jan 22nd, however if you would like
 * Brief written description (describe your process, what inspired you, what you struggled with, etc)
 * What are your next steps if you had more time?
 * What did you learn from "testing" your project with users (if you write your post after tomorrow).
-* Visual Documentation: screenshots, git animation, video, sketches, etc.
+* Visual Documentation: screenshots, gif animation, video, sketches, etc.
 * References: links to related projects, code samples, etc.
 * Code citations (what examples and libraries did you use?)
 * Link to running project
