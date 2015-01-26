@@ -20,7 +20,7 @@ Try incorporating the concept of _vectors_ and _forces_ into a sketch.  Here are
 * Include in your blog post documentation of your Processing sketch and any thoughts on the above reading materials. 
 * Duru: [Blog post 7] (http://dda255.imnyuad.com/blog/?p=55), [dart game//work in progress] (http://dda255.imnyuad.com/assignment7)
 * Thinh: [Sailing boat](http://tt1091.imnyuad.com/Assignment7/), [write-up](http://tt1091.imnyuad.com/blog/?p=44)
-* Jocelyn: 
+* Jocelyn: [Quiet Doesn't Exist](http://jks405.imnyuad.com/assignment7), [Blog](http://jks405.imnyuad.com/blog/?p=86) 
 * Amber: [Snow with Vectors](http://an1665.imnyuad.com/assignment7/), [write-up](http://an1665.imnyuad.com/blog/?p=60)
 * Eszter: [Rainy London with vectors] (http://es3099.imnyuad.com/assignment7/), [write-up] (http://es3099.imnyuad.com/blog/?p=94) 
 * Benny: [Sorting] (http://pyl266.imnyuad.com/Assignment%2007/), [Vectors and Forces write-up] (http://pyl266.imnyuad.com/blog/?p=90)
