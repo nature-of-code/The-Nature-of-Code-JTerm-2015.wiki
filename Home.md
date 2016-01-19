@@ -7,7 +7,7 @@
 * [Assignment #6](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-6)
 * [Assignment #7](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Assignment-7)
 * [Project Proposal](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Project-Proposal)
-* [Final Project Workshop](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Workshop)
+* [Final Project Workshop](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Final-Project-Workshop)
 * [Final Project Documentation](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Projects)
 
 ## Tutorials
